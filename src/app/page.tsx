@@ -5,6 +5,8 @@ import ProductCard from "@/components/products/ProductCard";
 import { Zap, Shield, Truck, RefreshCw, ArrowRight, ChevronRight } from "lucide-react";
 import { formatPrice } from "@/lib/utils";
 
+export const dynamic = "force-dynamic";
+
 const sports = [
   { name: "Cricket", slug: "cricket", emoji: "🏏", image: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=600&auto=format&fit=crop&q=80" },
   { name: "Football", slug: "football", emoji: "⚽", image: "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&auto=format&fit=crop&q=80" },

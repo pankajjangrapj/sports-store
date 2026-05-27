@@ -4,6 +4,8 @@ import { prisma } from "@/lib/prisma";
 import ProductCard from "@/components/products/ProductCard";
 import FilterDrawer from "@/components/products/FilterDrawer";
 
+export const dynamic = "force-dynamic";
+
 interface Props {
   params: Promise<{ sport: string }>;
   searchParams: Promise<Record<string, string>>;

@@ -4,6 +4,8 @@ import FilterDrawer from "@/components/products/FilterDrawer";
 import Link from "next/link";
 import type { Metadata } from "next";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "All Sports Equipment",
   description: "Browse our complete collection of premium sports equipment.",
